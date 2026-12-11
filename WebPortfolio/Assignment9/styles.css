@@ -1,0 +1,199 @@
+
+
+body {
+    background-image: url("images/Background.JPG");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* nav */
+header {
+    background-color: #cfba9d;
+    color: #14212c;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h3 {
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    background-color: #18364e;
+    text-decoration: none;
+    margin-left: 15px;
+    padding: 10px 18px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+/* banner */
+.hero {
+    background-image: url("images/Capitol.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    color: white;
+}
+
+.hero h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 900;
+    font-size: 170px;
+    margin: 0;
+}
+
+.hero p {
+    max-width: 400px;
+    margin-top: 0;
+    font-size: 18px;
+}
+
+/* Other page headings */
+.page-title {
+    background-color: #18364e;
+    padding: 10px 30px;
+}
+
+.page-title h1 {
+    font-size: 40px;
+    margin: 5px 0;
+}
+
+/* Main */
+main {
+    padding: 30px;
+    min-height: 430px;
+}
+
+/* Info cards */
+.card {
+    background-color: #18364e;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 65%;
+    padding: 20px;
+    margin-bottom: 25px;
+    margin-top: 25px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.card img {
+    width: 180px;
+    height: 140px;
+    object-fit: cover;
+}
+
+.card h2 {
+    font-size: 22px;
+    font-family: "Arial Black", Arial, sans-serif;
+    font-weight: bold;
+}
+
+.card p {
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.card a {
+    display: inline-block;
+    background-color: white;
+    color: #0b3b63;
+    text-decoration: none;
+    padding: 8px 12px;
+    margin: 5px 0;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.card a:hover {
+    background-color: #d9d9d9;
+}
+
+/* Footer */
+footer {
+    background-color: #18364e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+footer h2 {
+    margin: 5px;
+    font-size: 22px;
+}
+
+footer p {
+    margin: 5px;
+    font-size: 14px;
+}
+
+/* Small cards */
+@media screen and (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+
+    .hero h1 {
+        font-size: 80px;
+    }
+
+    .card {
+        width: auto;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .card img {
+        max-width: 100%;
+    }
+}
+
+
+/* Contact section */
+.contact-section {
+    background-color: #18364e;
+    padding: 20px;
+    margin-top: 30px;
+    width: 65%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.contact-section textarea {
+    width: 95%;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+}
+
+.contact-section button {
+    background-color: #f2f2f2;
+    color: #0b3b63;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+

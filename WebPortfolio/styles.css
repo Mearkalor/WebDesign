@@ -1,0 +1,144 @@
+/* Page setup */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #1b0a06;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Navigation */
+.site-header {
+    background-color: #572d27;
+    margin: 20px auto;
+    padding: 12px 18px;
+    width: 90%;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.site-name {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.navigation {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.navigation a {
+    background-color: #eeeeee;
+    color: #301613;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    background-color: #301613;
+    color: white;
+}
+
+/* Main content */
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Banner */
+.home-banner {
+    height: 260px;
+    background-color: #572d27;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 8px;
+    margin: 25px 0;
+}
+
+.home-banner h1 {
+    color: white;
+    font-size: 50px;
+    letter-spacing: 3px;
+}
+
+/* Introduction */
+.intro-section {
+    border-top: 2px solid white;
+    padding: 25px 0;
+}
+
+.intro-text h2 {
+    margin-top: 0;
+}
+
+/* Project cards */
+.page-heading {
+    border-bottom: 2px solid white;
+    padding: 15px 5px;
+    margin: 25px 0;
+    font-size: 28px;
+}
+
+.project-cards {
+    display: flex;
+    gap: 20px;
+}
+
+.project-card {
+    background-color: #572d27;
+    border-radius: 8px;
+    padding: 22px;
+    flex: 1;
+}
+
+.project-card h3 {
+    margin-top: 0;
+}
+
+.project-card p {
+    line-height: 1.6;
+}
+
+/* Buttons */
+.button-link {
+    display: inline-block;
+    background-color: #eeeeee;
+    color: #301613;
+    border-radius: 6px;
+    padding: 12px 18px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.button-link:hover {
+    background-color: #c34a35;
+    color: white;
+}
+
+/* Footer */
+.site-footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 35px;
+    background-color: #572d27;
+}
+
+.site-footer p {
+    margin: 5px;
+}
